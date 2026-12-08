@@ -1,0 +1,40 @@
+
+.detail .action,.booking form .action,dialog .action,
+.detail-jumps .detail-button,.detail-event .detail-book {
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  min-height:44px;min-width:0;width:fit-content;padding:8px 14px;
+  border:1px solid #687b72;border-radius:2px;background:transparent;
+  color:#f0eee7;font-size:14px;font-weight:500;line-height:1.35;
+  text-align:center;text-decoration:none;
+}
+.detail .action:hover,.booking form .action:hover,dialog .action:hover,
+.detail-jumps .detail-button:hover,.detail-event .detail-book:hover {
+  background:transparent;border-color:#a6b5ad;color:#f0eee7;text-decoration:none;
+}
+.detail-jumps .detail-button span,.detail-event .detail-book span,.action .action-arrow{color:#2d8278}
+.detail-heading-line{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.detail-heading-line h1{min-width:0}
+.copy-link{
+  display:inline-grid;place-items:center;flex:none;width:44px;height:44px;
+  padding:0;border:1px solid #53675c;border-radius:5px;
+  background:transparent;color:#f0eee7;cursor:pointer
+}
+.copy-link:hover{background:#263b32;border-color:#789889}
+.copy-status:not(:empty){
+  position:fixed;z-index:30;bottom:max(20px,env(safe-area-inset-bottom));right:clamp(16px,4vw,48px);
+  max-width:calc(100% - 32px);padding:10px 15px;border:1px solid #53675c;
+  border-radius:5px;background:#18231e;color:#f0eee7;font:14px/1.4 var(--body,Manrope,Arial,sans-serif);
+}
+.copy-status:empty{display:none}
+.copy-fallback{position:fixed;left:0;top:0;width:1px;height:1px;opacity:0}
+@media(max-width:720px){.detail-jumps .detail-button{flex:none}}
+
+.detail .action[href="#booking"]{border:0;padding-inline:0}
+@media (prefers-reduced-motion: no-preference){
+  .copy-status:not(:empty){transition:opacity 160ms ease-out,transform 160ms ease-out}
+  dialog[open]{transition:opacity 180ms ease-out,transform 180ms ease-out}
+  @starting-style{
+    .copy-status:not(:empty){opacity:0;transform:translateY(4px)}
+    dialog[open]{opacity:0;transform:translateY(6px)}
+  }
+}

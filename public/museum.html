@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070908">
+  <title>О музее · Музей Ламановой</title>
+  <link rel="stylesheet" href="events.css">
+  <link rel="stylesheet" href="museum.css">
+  
+<script defer src="museum.js"></script>
+
+
+  <link rel="stylesheet" href="thread-cursor.css"><script defer src="thread-cursor.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="brand" href="index.old-reference.html#home" aria-label="Музей Ламановой — главная">
+      <img class="brand-mark" src="assets/museum-logo-portrait.png" alt="">
+      <span class="brand-name">Музей моды и портновского искусства им. Н. П. Ламановой</span>
+    </a>
+    <nav class="main-nav" aria-label="Основная навигация"><a href="archive.html" data-link="archive">Архив</a>
+      <a href="index.old-reference.html#lamanova-era">Ламанова и эпоха</a>
+      <a href="events.html">События</a>
+      <a href="index.old-reference.html#visit">Посетить</a>
+      <a href="museum.html" aria-current="page">О музее</a></nav>
+    <span class="city">Нижний Новгород</span>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path></svg>
+    </button>
+    <nav class="mobile-nav" id="mobileNav" aria-label="Мобильная навигация"><a href="archive.html" data-link="archive">Архив</a>
+      <a href="index.old-reference.html#lamanova-era">Ламанова и эпоха</a>
+      <a href="events.html">События</a>
+      <a href="index.old-reference.html#visit">Посетить</a>
+      <a href="museum.html" aria-current="page">О музее</a></nav>
+  </header>
+  
+  <main class="wrap museum-page">
+    <section class="museum-intro" aria-labelledby="museum-heading">
+      <div>
+        <p class="meta">Нижний Новгород · Сергиевская, 8</p>
+        <h1 id="museum-heading">О музее</h1>
+        <p class="museum-lead">Музей моды и портновского искусства имени Надежды Ламановой</p>
+        <p class="muted">В собрании музея — народные костюмы, аксессуары, швейные машины и портновские инструменты. По этим вещам можно проследить, как одежду создавали, носили и берегли.</p>
+        <a class="museum-link" href="index.old-reference.html#visit">Спланировать визит <span aria-hidden="true">↗</span></a>
+      </div>
+      <figure>
+        <img src="assets/archive-folk-group.jpg" width="920" height="804" alt="Нижегородские костюмы на манекенах в экспозиции музея" fetchpriority="high">
+        <figcaption>Народный костюм Нижегородской губернии</figcaption>
+      </figure>
+    </section>
+    <section class="museum-collection" aria-labelledby="museum-collection-heading">
+      <div class="museum-section-copy">
+        <h2 id="museum-collection-heading">От кроя до костюма</h2>
+        <p class="muted">Рассмотрите золотную вышивку и устройство швейной машины. В архиве у каждого предмета есть фотографии, история и характеристики.</p>
+        <a class="museum-link" href="archive.html">Открыть архив <span aria-hidden="true">↗</span></a>
+      </div>
+      <a class="museum-object" href="archive.html?object=tula">
+        <img src="assets/archive-tula-side.jpg" width="1680" height="1120" alt="" loading="lazy" decoding="async">
+        <span>Швейная машина «Тула» ↗</span>
+      </a>
+      <a class="museum-object" href="archive.html?object=dushegreya">
+        <img src="assets/archive-folk-exhibition.jpg" width="1680" height="2923" alt="" loading="lazy" decoding="async">
+        <span>Душегрея ↗</span>
+      </a>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <span>Музей Ламановой · Нижний Новгород, Сергиевская, 8</span>
+    <a href="https://lamanovamuseumnn.ru/schedule">Расписание музея ↗</a>
+  </footer>
+</body>
+</html>
